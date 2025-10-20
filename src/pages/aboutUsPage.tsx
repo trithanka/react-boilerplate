@@ -1,9 +1,8 @@
-import React from 'react'
 
-const aboutUsPage = () => {
+const AboutUsPage = () => {
   return (
     <div>aboutUsPage</div>
   )
 }
 
-export default aboutUsPage
+export default AboutUsPage

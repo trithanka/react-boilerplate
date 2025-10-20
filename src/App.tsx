@@ -1,10 +1,11 @@
 import Router from './router/Router'
+import { QueryProvider } from './lib/query/providers'
 
 const App = () => {
   return (
-    <div className='bg-gray-100'>
+    <QueryProvider>
       <Router />
-    </div>
+    </QueryProvider>
   )
 }
 
